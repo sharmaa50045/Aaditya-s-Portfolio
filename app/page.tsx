@@ -11,6 +11,8 @@ import { HomeScreen } from "@/components/screens/HomeScreen";
 import { JourneyScreen } from "@/components/screens/JourneyScreen";
 import { WorkScreen } from "@/components/screens/WorkScreen";
 import { siteUrl } from "@/lib/default-content";
+
+
 import { getContent } from "@/lib/store";
 
 // Static page, regenerated instantly when you save in /admin (and at most every 10 minutes otherwise).
